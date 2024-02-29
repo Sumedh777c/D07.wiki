@@ -17,4 +17,4 @@ Cs department 1st sem
 create table
 |SL.no|Name|srn|photo|
 |-----|----|---|-----|
-|1.|Sumedh|02fe23bcs043|no img|
+|1.|Sumedh|02fe23bcs043|<img src= "https://github.com/Sumedh777c/D07/assets/161702253/188929d1-aeb6-4d10-892f-d1e844883ade" width ="50" height="50" >|
